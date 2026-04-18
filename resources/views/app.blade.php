@@ -15,6 +15,6 @@
     </head>
     <body class="font-sans antialiased">
         @inertia
-        <p>more text!</p>
+        <p>more text!!</p>
     </body>
 </html>
